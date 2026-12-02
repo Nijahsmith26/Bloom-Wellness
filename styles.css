@@ -1,0 +1,150 @@
+body {
+    background-color: #fff9f1;
+    font-family: Arial, sans-serif;
+    color: #333333;
+    margin: 0;
+}
+header {
+    background-color: #f5d5de;
+    text-align: center;
+    padding: 30px;
+}
+header h1 {
+    margin: 0;
+}
+nav {
+    background-color: #a8b89e;
+    text-align: center;
+    padding: 15px;
+}
+nav a {
+    color: black;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+    display: inline-block;
+}
+nav a:hover {
+    color: #803d58;
+    text-decoration: underline;
+}
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+h2 {
+    color: #803d58;
+}
+.intro {
+    background-color: #f5d5de;
+    padding: 30px;
+    text-align: center;
+    border-radius: 10px;
+}
+.boxes {
+    display: flex;
+    gap: 20px;
+}
+.box {
+    background-color: white;
+    border: 2px solid #a8b89e;
+    border-radius: 10px;
+    padding: 20px;
+    flex: 1;
+}
+.box a {
+    color: #803d58;
+    font-weight: bold;
+}
+section {
+    margin-bottom: 30px;
+}
+p {
+    line-height: 1.6;
+}
+li {
+    margin-bottom: 10px;
+}
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+footer {
+    background-color: #a8b89e;
+    text-align: center;
+    padding: 15px;
+}
+@media screen and (max-width: 600px) {
+    .boxes {
+        flex-direction: column;
+    }
+
+    nav a {
+        display: block;
+    }
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th {
+    background-color: #a8b89e;
+}
+
+th, td {
+    border: 1px solid #a8b89e;
+    padding: 12px;
+    text-align: left;
+}
+
+tr:nth-child(even) {
+    background-color: #f5d5de;
+}
+form {
+    background-color: white;
+    padding: 25px;
+    border: 2px solid #a8b89e;
+    border-radius: 10px;
+    max-width: 600px;
+    margin: auto;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+button {
+    background-color: #a8b89e;
+    color: black;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #f5d5de;
+}
+.page-image {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-top: 20px;
+}
